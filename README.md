@@ -1,6 +1,5 @@
 ## Hi there 👋
-# 💫 About Me:
-<br><br>🔭 Currently working on: AI-powered applications, intelligent agents & real-world software projects.<br><br>👯 Looking to collaborate on: AI/ML, Data Science, Full-Stack Development & innovative tech projects.<br><br>🤝 Looking for help with: Building scalable AI solutions, ML model development & system architecture.<br><br>🌱 Currently learning: Artificial Intelligence, Machine Learning, Data Engineering, Cloud & Advanced Software Development.<br><br>💬 Ask me about: Python, React, Next.js, AI/ML, Data Science, Full-Stack Development & Hackathons.<br><br>⚡ Fun fact: I don't just learn technologies; I love turning ideas into working products. 🚀
+# 💫 About Me:<br><br>🔭 Currently working on: AI-powered applications, intelligent agents & real-world software projects.<br><br>👯 Looking to collaborate on: AI/ML, Data Science, Full-Stack Development & innovative tech projects.<br><br>🤝 Looking for help with: Building scalable AI solutions, ML model development & system architecture.<br><br>🌱 Currently learning: Artificial Intelligence, Machine Learning, Data Engineering, Cloud & Advanced Software Development.<br><br>💬 Ask me about: Python, React, Next.js, AI/ML, Data Science, Full-Stack Development & Hackathons.<br><br>⚡ Fun fact: I don't just learn technologies; I love turning ideas into working products. 🚀
 
 
 ## 🌐 Socials:
